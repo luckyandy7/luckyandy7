@@ -2,9 +2,9 @@
 <title>Project NOOS</title>
 <style>.small{display:none}@media(max-width:300px){.wide{display:none}.small{display:inline}}</style>
 <rect width="540" height="206" rx="23" fill="#131725"/>
-<g class="small" fill="#fafaff"><text x="24" y="68" font-size="51" font-weight="700" letter-spacing="-2">Project NOOS</text><text x="24" y="128" font-size="39" fill="#ccd1e2">Explore EEG signals<tspan x="24" dy="46">in real time.</tspan></text><use href="#mark" transform="translate(478 50) scale(.59)"/></g>
+<g class="small" fill="#fafaff"><text x="24" y="68" font-size="51" font-weight="700" letter-spacing="-2">Project NOOS</text><text x="24" y="128" font-size="39" fill="#ccd1e2">EEG-driven music<tspan x="24" dy="46">and lighting.</tspan></text><use href="#mark" transform="translate(478 50) scale(.59)"/></g>
 <g class="wide"><g fill="#7df2d1" font-size="17" letter-spacing="2" font-family="monospace">
-<text x="28" y="42">02 / BRAIN–COMPUTER</text>
+<text x="28" y="42">02 / EEG FEEDBACK</text>
 <path d="M495 29h16v16m0-16-17 17" stroke="#7df2d1" stroke-width="2.5" fill="none"/></g>
 <g transform="translate(421 91)"><g id="mark"><svg x="-72" y="-72" width="144" height="144" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
   <g fill="none" stroke="#7df2d1" stroke-linecap="round" stroke-linejoin="round">
@@ -20,4 +20,4 @@
   </g>
 </svg></g></g>
 <text x="26" y="111" font-size="40" font-weight="700" letter-spacing="-1.4" fill="#fafaff">Project NOOS</text>
-<text x="28" y="174" font-size="23" fill="#ccd1e2">Explore EEG signals in real time.</text></g></svg>
+<text x="28" y="174" font-size="23" fill="#ccd1e2">Turn EEG signals into music and light.</text></g></svg>
