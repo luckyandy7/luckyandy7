@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="206" viewBox="0 0 540 206" font-family="Helvetica Neue, Arial, sans-serif">
+<title>Ordo</title>
+<rect width="540" height="206" rx="23" fill="#131725"/>
+<g fill="#97c2ff" font-size="17" letter-spacing="2" font-family="monospace">
+<text x="28" y="42">04 / SCHEDULING</text>
+<path d="M495 29h16v16m0-16-17 17" stroke="#97c2ff" stroke-width="2.5" fill="none"/></g>
+<g transform="translate(429 98)" stroke="#97c2ff" fill="none" stroke-width="1.9"><ellipse cx="-28" cy="24" rx="31" ry="48" transform="rotate(26)"/>
+<ellipse cx="-22" cy="19" rx="31" ry="48" transform="rotate(26)"/>
+<ellipse cx="-16" cy="14" rx="31" ry="48" transform="rotate(26)"/>
+<ellipse cx="-10" cy="9" rx="31" ry="48" transform="rotate(26)"/>
+<ellipse cx="-4" cy="4" rx="31" ry="48" transform="rotate(26)"/>
+<ellipse cx="2" cy="-1" rx="31" ry="48" transform="rotate(26)"/>
+<ellipse cx="8" cy="-6" rx="31" ry="48" transform="rotate(26)"/>
+<ellipse cx="14" cy="-11" rx="31" ry="48" transform="rotate(26)"/>
+<ellipse cx="20" cy="-16" rx="31" ry="48" transform="rotate(26)"/>
+<ellipse cx="26" cy="-21" rx="31" ry="48" transform="rotate(26)"/></g>
+<text x="26" y="111" font-size="40" font-weight="700" letter-spacing="-1.4" fill="#fafaff">Ordo</text>
+<text x="28" y="174" font-size="23" fill="#ccd1e2">Fit tasks into a busy calendar.</text></svg>
