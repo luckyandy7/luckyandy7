@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="206" viewBox="0 0 540 206" font-family="Helvetica Neue, Arial, sans-serif">
+<title>Gesture Bridge</title>
+<rect width="540" height="206" rx="23" fill="#131725"/>
+<g fill="#baabff" font-size="17" letter-spacing="2" font-family="monospace">
+<text x="28" y="42">01 / INTERACTION</text>
+<path d="M495 29h16v16m0-16-17 17" stroke="#baabff" stroke-width="2.5" fill="none"/></g>
+<g transform="translate(429 98)" stroke="#baabff" fill="none" stroke-width="1.9"><ellipse rx="56" ry="23" transform="rotate(0)"/>
+<ellipse rx="56" ry="23" transform="rotate(15)"/>
+<ellipse rx="56" ry="23" transform="rotate(30)"/>
+<ellipse rx="56" ry="23" transform="rotate(45)"/>
+<ellipse rx="56" ry="23" transform="rotate(60)"/>
+<ellipse rx="56" ry="23" transform="rotate(75)"/>
+<ellipse rx="56" ry="23" transform="rotate(90)"/>
+<ellipse rx="56" ry="23" transform="rotate(105)"/>
+<ellipse rx="56" ry="23" transform="rotate(120)"/>
+<ellipse rx="56" ry="23" transform="rotate(135)"/>
+<ellipse rx="56" ry="23" transform="rotate(150)"/>
+<ellipse rx="56" ry="23" transform="rotate(165)"/></g>
+<text x="26" y="111" font-size="40" font-weight="700" letter-spacing="-1.4" fill="#fafaff">Gesture Bridge</text>
+<text x="28" y="174" font-size="23" fill="#ccd1e2">Control a PC with gestures or voice.</text></svg>
